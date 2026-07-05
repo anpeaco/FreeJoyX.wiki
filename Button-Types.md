@@ -84,11 +84,16 @@ off. Useful for mapping a 4-position rotary selector.
 Step through a sequence of slots on each press. Use for ordered
 selector switches.
 
-## ENCODER_INPUT_A / ENCODER_INPUT_B
+## Encoder
 
-Software-decoded encoder pair. For hardware-quadrature encoders, use
-the dedicated Fast Encoder pin pairs (PA8/PA9 and PB6/PB7 on F103)
-configured from the Axes tab instead — they don't appear here.
+Marks a pin as one line of a **software (slow) encoder**. Tag both of an
+encoder's lines `Encoder`, then pair them (which is Pin A, which is Pin
+B, the 1×/2×/4× resolution, queue mode) on the **Encoders** tab — the
+pairing is explicit and stored by identity, replacing upstream FreeJoy's
+positional `Encoder A` / `Encoder B` zip. **Hardware-quadrature (fast)
+encoders** are separate: they sit on fixed timer pins (PA8/PA9, PB6/PB7
+on F103), are enabled from the Encoders tab, and drive an **axis** rather
+than buttons. See **[Encoders](Encoders)** for the full model.
 
 ## LOGIC
 

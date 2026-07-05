@@ -8,6 +8,9 @@ and additional configurator features.
 
 - **[Button Types](Button-Types)** — what every entry in the
   Function dropdown does, with timing diagrams.
+- **[Encoders](Encoders)** — fast (hardware) vs slow (software)
+  encoders, the 1×/2×/4× decode, queue mode, and how the slow-encoder
+  path diverges from upstream FreeJoy.
 - **[Gesture Coexistence](Gesture-Coexistence)** — when TAP,
   DOUBLE_TAP, and NORMAL can share a physical input, and how the
   firmware resolves between them.
